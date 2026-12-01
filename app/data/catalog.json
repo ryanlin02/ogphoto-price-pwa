@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-11-30T13:47:11.835Z",
+  "generatedAt": "2026-12-01T21:12:26.751Z",
   "categoryCount": 66,
-  "productCount": 418,
+  "productCount": 419,
   "categories": [
     {
       "id": "56",
@@ -530,6 +530,20 @@
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=355",
       "description": "‧亮：色彩亮度:2600lm\n\n‧對比度: 3000:1\n\n‧快速開機 / 0秒關機\n\n‧5000小時長效燈泡\n\n*\n\n環境規格-消耗電力\n\n約283W / 234W (Normal / Eco)",
       "accessories": "電源線 * 1\n\nAV影像線 * 1\n\nVGA影像線*1\n\nHDMI 轉 VGA 轉接線 * 1 (含電源線)\n\n遙控器 * 1\n收納包 * 1"
+    },
+    {
+      "id": "738",
+      "name": "EPSON EH-TW840 商用 3LCD 投影機【4000 ANSI】",
+      "categoryId": "55",
+      "category": "投 影 機 / 布 幕",
+      "group": "商 務 設 備",
+      "dailyRate": "750",
+      "deposit": "3000",
+      "promissoryNote": "22000",
+      "imageUrl": "https://ogphoto.gglisten.com/files/zimgeh-tw840-1796140835.jpg",
+      "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=738",
+      "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n----------------------------------\n\n影像與投影規格\n\n■ 投影技術：3LCD（RGB 三片 TFT LCD 同時聚合呈像）\n\n■ 原生解析度：1080p Full HD（1920 &times; 1080，2,073,600 dots &times; 3）\n\n■ 畫面比例：16:9\n\n■ 白色／彩色亮度：4,000 流明／4,000 流明\n\n■ 對比度：16,000:1\n\n■ 色彩重現：全彩（10-bit，最高約 1,677 萬色）\n\n■ 投影尺寸：34～337 吋\n\n最小尺寸限制：34 吋（約 91～109 公分）起跳\n\n■ 投射比範圍：1.21～1.45\n\n■ 鏡頭調整：手動光學變焦（Zoom）與對焦（Focus），\n\n焦距 F:1.49-1.72、f:16.9-20.28 mm\n\n■ 梯形修正：垂直 &plusmn;30 度（自動）、水平 &plusmn;30 度\n\n光源、音效與介面\n\n■ 燈泡類型與壽命：230W UHE 燈泡（型號 ELPLP97），\n\n壽命約 6,000 小時（一般）／12,000 小時（Eco）\n\n■ 內建喇叭：2W &times; 1\n\n■ 輸入／輸出端子：HDMI &times; 2（支援 HDCP 1.4），\n\n另具備 USB 與立體聲迷你音訊介面\n\n機身與電源\n\n■ 尺寸（寬 &times; 深 &times; 高）：30.2 &times; 25.2 &times; 9.2 cm\n\n■ 重量：約 2.8 kg\n\n■ 風扇噪音：37 dB（一般）／28 dB（Eco）\n\n■ 電源與耗電量：100-240V AC，50/60Hz\n\n耗電量 345W（一般）／235W（Eco）",
+      "accessories": "電源線 * 1\n\nHDMI線 * 1\n\n收納包 * 1"
     },
     {
       "id": "637",
@@ -2307,7 +2321,7 @@
       "imageUrl": "https://www.ogphoto.com.tw/files/zimg0t4a3493-1-1664364835.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=417",
       "description": "嘉義 租 SONY ILME - FX6 機身\n\n租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n-------------------------------------\n\n■全片幅性能，具高感光度和預設電影畫面風格\n\n■走在尖端的電影功能，包含即時人眼追蹤對焦和面孔偵測\n\n■4K (QFHD) 高影格率 120 fps 錄製\n\n■內建電子可調式 ND 濾鏡\n\n■以 S-Cineton 實現電影級色彩科學\n\n■感光元件規格: 35 mm 全片幅單晶片 CMOS 感光元件\n\n■像素: 約 1,290 萬像素 (總共)，約 1,020 萬像素 (有效)\n\n■內建光學濾鏡 清晰的線性可調式 ND (1/4 ND 至 1/128 ND)\n\n■16 位元 RAW 資料輸出\n\n■感度: ISO 800/12,800\n\n■快門速度: 64F 至 1/8000 秒",
-      "accessories": "充電器(含電源線) * 1\n\nSD128G 記憶卡 * 1\n\n機身蓋*1\n\n原廠提手收音模組 * 1\n\n原廠側扶手 * 1\n相機包 * 1"
+      "accessories": "電池 * 2\n\n充電器(含電源線) * 1\n\nSD128G 記憶卡 * 1\n\n機身蓋*1\n\n原廠提手收音模組 * 1\n原廠側扶手 * 1\n\n相機包 * 1"
     },
     {
       "id": "324",
@@ -6328,8 +6342,8 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-11-26T12:41:32.971Z",
+    "previousGeneratedAt": "2026-11-30T13:47:11.835Z",
     "previousProductCount": 418,
-    "productCountChange": 0
+    "productCountChange": 1
   }
 }

@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-01T21:12:26.751Z",
+  "generatedAt": "2026-12-03T02:24:34.603Z",
   "categoryCount": 66,
-  "productCount": 419,
+  "productCount": 418,
   "categories": [
     {
       "id": "56",
@@ -533,7 +533,7 @@
     },
     {
       "id": "738",
-      "name": "EPSON EH-TW840 商用 3LCD 投影機【4000 ANSI】",
+      "name": "EPSON EH-TW840 商務 3LCD 投影機【4000 ANSI】",
       "categoryId": "55",
       "category": "投 影 機 / 布 幕",
       "group": "商 務 設 備",
@@ -543,7 +543,7 @@
       "imageUrl": "https://ogphoto.gglisten.com/files/zimgeh-tw840-1796140835.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=738",
       "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n----------------------------------\n\n影像與投影規格\n\n■ 投影技術：3LCD（RGB 三片 TFT LCD 同時聚合呈像）\n\n■ 原生解析度：1080p Full HD（1920 &times; 1080，2,073,600 dots &times; 3）\n\n■ 畫面比例：16:9\n\n■ 白色／彩色亮度：4,000 流明／4,000 流明\n\n■ 對比度：16,000:1\n\n■ 色彩重現：全彩（10-bit，最高約 1,677 萬色）\n\n■ 投影尺寸：34～337 吋\n\n最小尺寸限制：34 吋（約 91～109 公分）起跳\n\n■ 投射比範圍：1.21～1.45\n\n■ 鏡頭調整：手動光學變焦（Zoom）與對焦（Focus），\n\n焦距 F:1.49-1.72、f:16.9-20.28 mm\n\n■ 梯形修正：垂直 &plusmn;30 度（自動）、水平 &plusmn;30 度\n\n光源、音效與介面\n\n■ 燈泡類型與壽命：230W UHE 燈泡（型號 ELPLP97），\n\n壽命約 6,000 小時（一般）／12,000 小時（Eco）\n\n■ 內建喇叭：2W &times; 1\n\n■ 輸入／輸出端子：HDMI &times; 2（支援 HDCP 1.4），\n\n另具備 USB 與立體聲迷你音訊介面\n\n機身與電源\n\n■ 尺寸（寬 &times; 深 &times; 高）：30.2 &times; 25.2 &times; 9.2 cm\n\n■ 重量：約 2.8 kg\n\n■ 風扇噪音：37 dB（一般）／28 dB（Eco）\n\n■ 電源與耗電量：100-240V AC，50/60Hz\n\n耗電量 345W（一般）／235W（Eco）",
-      "accessories": "電源線 * 1\n\nHDMI線 * 1\n\n收納包 * 1"
+      "accessories": "電源線 * 1\n\n遙控器 * 1\n\nHDMI線 * 1\n\n收納包 * 1"
     },
     {
       "id": "637",
@@ -4765,20 +4765,6 @@
       "accessories": "讀卡機\n\nSONY G2 讀卡機(含線) * 1"
     },
     {
-      "id": "656",
-      "name": "TenaFe CFexpress Type-B 512G 記憶卡",
-      "categoryId": "57",
-      "category": "記 憶 卡",
-      "group": "週 邊 器 材",
-      "dailyRate": "350",
-      "deposit": "1000",
-      "promissoryNote": "5000",
-      "imageUrl": "https://ogphoto.gglisten.com/files/zimgcf-b-512-1753807583.jpg",
-      "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=656",
-      "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n----------------------------------\n\n■容量 512GB\n\n■最大讀取速度 1600 MB/秒\n\n■最大寫入速度 1600 MB/秒\n\n■格式 CFexpress&trade; B 型\n\n■尺寸(毫米) 29.6*38.5*3.8\n\n■重量 10g\n\n■工作溫度 -10 &deg;C～70 &deg;C\n\n■儲存溫度 -20 &deg;C",
-      "accessories": ""
-    },
-    {
       "id": "420",
       "name": "WISE Advanced CFexpress TYPE B 128G 記憶卡",
       "categoryId": "57",
@@ -6342,8 +6328,8 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-11-30T13:47:11.835Z",
-    "previousProductCount": 418,
-    "productCountChange": 1
+    "previousGeneratedAt": "2026-12-01T21:12:26.751Z",
+    "previousProductCount": 419,
+    "productCountChange": -1
   }
 }

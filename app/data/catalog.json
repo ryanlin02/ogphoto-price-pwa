@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-05T12:02:28.354Z",
+  "generatedAt": "2026-12-06T12:00:22.739Z",
   "categoryCount": 66,
   "productCount": 418,
   "categories": [
@@ -5230,7 +5230,7 @@
       "categoryId": "37",
       "category": "道 具",
       "group": "週 邊 器 材",
-      "dailyRate": "280",
+      "dailyRate": "350",
       "deposit": "1000",
       "promissoryNote": "2000",
       "imageUrl": "https://www.ogphoto.com.tw/files/zimg500-1662302354.jpg",
@@ -5244,7 +5244,7 @@
       "categoryId": "37",
       "category": "道 具",
       "group": "週 邊 器 材",
-      "dailyRate": "380",
+      "dailyRate": "450",
       "deposit": "1000",
       "promissoryNote": "3500",
       "imageUrl": "https://www.ogphoto.com.tw/files/zimg%E7%85%99%E9%9C%A7-1667085107.jpg",
@@ -5258,7 +5258,7 @@
       "categoryId": "37",
       "category": "道 具",
       "group": "週 邊 器 材",
-      "dailyRate": "380",
+      "dailyRate": "450",
       "deposit": "1000",
       "promissoryNote": "3500",
       "imageUrl": "https://ogphoto.gglisten.com/files/zimg%E7%85%99%E9%9C%A7-1763095239.jpg",
@@ -6328,7 +6328,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-04T04:22:23.436Z",
+    "previousGeneratedAt": "2026-12-05T12:02:28.354Z",
     "previousProductCount": 418,
     "productCountChange": 0
   }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-07T13:34:15.645Z",
+  "generatedAt": "2026-12-08T14:32:33.416Z",
   "categoryCount": 66,
   "productCount": 418,
   "categories": [
@@ -452,7 +452,7 @@
       "categoryId": "64",
       "category": "多 媒 體 音 箱",
       "group": "商 務 設 備",
-      "dailyRate": "300",
+      "dailyRate": "350",
       "deposit": "1000",
       "promissoryNote": "6500",
       "imageUrl": "https://ogphoto.gglisten.com/files/zimgmarshall-1701515485.jpg",
@@ -466,7 +466,7 @@
       "categoryId": "64",
       "category": "多 媒 體 音 箱",
       "group": "商 務 設 備",
-      "dailyRate": "400",
+      "dailyRate": "500",
       "deposit": "1000",
       "promissoryNote": "6000",
       "imageUrl": "https://ogphoto.gglisten.com/files/zimg%E9%9B%99%E9%BA%A5%E5%85%8B%E9%A2%A8-1688535889.jpg",
@@ -6328,7 +6328,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-06T12:00:22.739Z",
+    "previousGeneratedAt": "2026-12-07T13:34:15.645Z",
     "previousProductCount": 418,
     "productCountChange": 0
   }

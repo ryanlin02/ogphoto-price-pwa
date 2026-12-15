@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-14T19:24:13.036Z",
+  "generatedAt": "2026-12-15T23:13:38.375Z",
   "categoryCount": 66,
   "productCount": 418,
   "categories": [
@@ -415,7 +415,7 @@
       "promissoryNote": "10000",
       "imageUrl": "https://ogphoto.gglisten.com/files/zimg5750-1716788430.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=378",
-      "description": "租期1~2天：租金＄300/日\n\n租期3~10天：租金＄180/日\n\n租期11~20天：租金＄170/日\n\n租期20日以上為包月計算＄3000/月\n\n*租期11天以上用戶如不方便押證件，可押金提高至$4000代替\n\n*此筆電 Win7 系統已不支援電腦版 Line 使用，僅適合簡易文書\n\n--------------------------------------\n\n■CPU：Intel Core i5-2450M 2.50GHz 四核心\n\n■RAM：6G\n\n■螢幕15.6吋\n\n■硬碟：SSD 240GB\n\n■顯示卡：NVIDIA GeForce GT 630M 2GB 獨顯\n\n■作業系統 : Windows 7 64位元",
+      "description": "租期1~2天：租金＄300/日\n\n租期3~10天：租金＄180/日\n\n租期11~20天：租金＄170/日\n\n租期20日以上為包月計算＄3000/月\n\n*租期11天以上用戶如不方便押證件，\n\n可押金提高至$4000代替。\n\n*此筆電 Win7 系統已不支援電腦版 Line 使用，\n\n僅適合簡易文書。\n\n--------------------------------------\n\n■CPU：Intel Core i5-2450M 2.50GHz 四核心\n\n■RAM：6G\n\n■螢幕15.6吋\n\n■硬碟：SSD 240GB\n\n■顯示卡：NVIDIA GeForce GT 630M 2GB 獨顯\n\n■作業系統 : Windows 7 64位元",
       "accessories": "電池 * 1\n\n電源控制盒*1\n\n電源線*1\n\n滑鼠 * 1 、 筆電包 * 1"
     },
     {
@@ -6328,7 +6328,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-13T17:51:44.530Z",
+    "previousGeneratedAt": "2026-12-14T19:24:13.036Z",
     "previousProductCount": 418,
     "productCountChange": 0
   }

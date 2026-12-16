@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-15T23:13:38.375Z",
+  "generatedAt": "2026-12-16T14:29:27.727Z",
   "categoryCount": 66,
   "productCount": 418,
   "categories": [
@@ -3410,18 +3410,32 @@
       "accessories": "電池 * 2組\n\n充電器*1\n\n專用套*1"
     },
     {
-      "id": "389",
-      "name": "Godox 神牛 TT685 TTL 機頂閃光燈",
+      "id": "739",
+      "name": "Godox V100 TTL 圓頭機頂閃光燈",
       "categoryId": "26",
       "category": "Canon 機頂閃光燈",
       "group": "燈 光",
-      "dailyRate": "200",
+      "dailyRate": "300",
       "deposit": "1000",
-      "promissoryNote": "3500",
-      "imageUrl": "https://www.ogphoto.com.tw/files/zimg876984-1657449905.jpg",
-      "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=389",
-      "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n-------------------------------------",
-      "accessories": "電池 * 2組\n\n充電器*1\n\n專用套*1"
+      "promissoryNote": "10000",
+      "imageUrl": "https://ogphoto.gglisten.com/files/zimg%E7%A5%9E%E7%89%9Bv1-1797423605.jpg",
+      "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=739",
+      "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n------------------------------------\n\n■ 閃光覆蓋範圍: 28~105mm\n\n■ 最大輸出 100Ws，支援 1/1 至 1/256 調光，100Ws\n\n全功率不過熱可連續閃光約 70～100 次。\n\n■ 燈頭旋轉角度: 旋轉/傾斜(水平0~330&deg;), 垂直-7~120&deg;(反射閃光)\n\n■ 配備 2.3 吋全彩觸控螢幕與簡體中文選單\n\n■ LED造型燈功率/色溫: 2W/3300K&plusmn;200K\n\n■ 鋰電池: 7.2V/2980mAh\n\n■ 回電時間: 約1.7秒，閃光燈準備就緒，回電指示燈亮起\n\n■ 閃光次數 (1/1檔全光輸出): 約400次\n\n■ 重量: 616g(含電池)",
+      "accessories": "電池 * 1\n\n電池連接線*1\n\n專用套*1"
+    },
+    {
+      "id": "725",
+      "name": "Godox VB30 鋰電池 【不單租】",
+      "categoryId": "26",
+      "category": "Canon 機頂閃光燈",
+      "group": "燈 光",
+      "dailyRate": "80",
+      "deposit": "0",
+      "promissoryNote": "1500",
+      "imageUrl": "https://ogphoto.gglisten.com/files/zimgvb30-1788237592.jpg",
+      "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=725",
+      "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n------------------------------------\n\n適用於:",
+      "accessories": ""
     },
     {
       "id": "91",
@@ -3464,20 +3478,6 @@
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=723",
       "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n------------------------------------\n\n■ 功率（1/1檔位）: 76Ws\n\n■ 閃光覆蓋範圍: 28~105mm\n\n■ 燈頭旋轉角度: 旋轉/傾斜(水平0~330&deg;), 垂直-7~120&deg;(反射閃光)\n\n■ 閃光持續時間: 1/300秒~1/20000秒\n\n■ LED造型燈功率/色溫: 2W/3300K&plusmn;200K\n\n■ 鋰電池: 7.2V/2980mAh\n\n■ 回電時間: 約1.3秒，閃光燈準備就緒，回電指示燈亮起\n\n■ 閃光次數 (1/1檔全光輸出): 約500次\n\n■ 重量: 580g(含電池)",
       "accessories": "分體式副閃光燈 * 1 、USB-C充電線 * 1 、磁吸圓頂柔光罩 * 1 、電池 * 1 、專用套 * 1"
-    },
-    {
-      "id": "725",
-      "name": "Godox VB30 鋰電池 【不單租】",
-      "categoryId": "36",
-      "category": "SONY 機頂閃光燈",
-      "group": "燈 光",
-      "dailyRate": "80",
-      "deposit": "0",
-      "promissoryNote": "1500",
-      "imageUrl": "https://ogphoto.gglisten.com/files/zimgvb30-1788237592.jpg",
-      "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=725",
-      "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n------------------------------------\n\n適用於:",
-      "accessories": ""
     },
     {
       "id": "326",
@@ -6328,7 +6328,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-14T19:24:13.036Z",
+    "previousGeneratedAt": "2026-12-15T23:13:38.375Z",
     "previousProductCount": 418,
     "productCountChange": 0
   }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-16T14:29:27.727Z",
+  "generatedAt": "2026-12-17T09:57:40.206Z",
   "categoryCount": 66,
   "productCount": 418,
   "categories": [
@@ -3416,7 +3416,7 @@
       "category": "Canon 機頂閃光燈",
       "group": "燈 光",
       "dailyRate": "300",
-      "deposit": "1000",
+      "deposit": "2000",
       "promissoryNote": "10000",
       "imageUrl": "https://ogphoto.gglisten.com/files/zimg%E7%A5%9E%E7%89%9Bv1-1797423605.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=739",
@@ -3457,7 +3457,7 @@
       "categoryId": "36",
       "category": "SONY 機頂閃光燈",
       "group": "燈 光",
-      "dailyRate": "300",
+      "dailyRate": "350",
       "deposit": "3000",
       "promissoryNote": "16000",
       "imageUrl": "https://www.ogphoto.com.tw/files/zimg60rm2-1673544040.jpg",
@@ -6328,7 +6328,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-15T23:13:38.375Z",
+    "previousGeneratedAt": "2026-12-16T14:29:27.727Z",
     "previousProductCount": 418,
     "productCountChange": 0
   }

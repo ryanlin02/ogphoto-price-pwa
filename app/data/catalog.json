@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-19T09:18:56.572Z",
+  "generatedAt": "2026-12-20T09:28:33.437Z",
   "categoryCount": 66,
   "productCount": 418,
   "categories": [
@@ -6328,7 +6328,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-18T09:42:13.462Z",
+    "previousGeneratedAt": "2026-12-19T09:18:56.572Z",
     "previousProductCount": 418,
     "productCountChange": 0
   }

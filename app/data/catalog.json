@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-20T09:28:33.437Z",
+  "generatedAt": "2026-12-21T10:41:53.125Z",
   "categoryCount": 66,
-  "productCount": 418,
+  "productCount": 417,
   "categories": [
     {
       "id": "56",
@@ -706,8 +706,8 @@
       "category": "Canon 單 眼 機 身",
       "group": "機 身",
       "dailyRate": "600",
-      "deposit": "4000",
-      "promissoryNote": "42000",
+      "deposit": "3000",
+      "promissoryNote": "38000",
       "imageUrl": "https://www.ogphoto.com.tw/files/zimg6d2-1646904153.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=168",
       "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n-------------------------------------\n\n全新2,620萬像素全片幅尺寸CMOS 影像感應器\n\n配備雙像素CMOS自動對焦（DAF）技術\n\n標準ISO範圍100-40000.\n\n採用最新DIGIC 7數位影像處理器\n\n連續拍攝速度最高約每秒6.5張",
@@ -1868,20 +1868,6 @@
       "imageUrl": "https://ogphoto.gglisten.com/files/zimg16-70-1727692716.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=615",
       "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n------------------------------------\n\n■ 相當於24-105mm(以35片幅計算)\n\n■ 全焦段F4恆定大光圈\n\n■ 內建OSS光學防手震",
-      "accessories": "保護鏡*1\n\n遮光罩*1\n\n鏡頭袋*1\n\n鏡頭前蓋*1\n\n鏡頭後蓋*1"
-    },
-    {
-      "id": "295",
-      "name": "SONY E 18-135mm F3.5-5.6 OSS【APS-C】",
-      "categoryId": "33",
-      "category": "SONY E-mount 變焦鏡頭",
-      "group": "鏡 頭",
-      "dailyRate": "250",
-      "deposit": "2000",
-      "promissoryNote": "19000",
-      "imageUrl": "https://www.ogphoto.com.tw/files/zimgsel18135_a-large_201d5-1616485341.jpg",
-      "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=295",
-      "description": "■APS-C 高倍率標準變焦鏡頭\n\n■內建光學影像穩定系統\n\n■近距離拍攝時美麗散景功能\n\n■快速、精準、安靜的自動對焦",
       "accessories": "保護鏡*1\n\n遮光罩*1\n\n鏡頭袋*1\n\n鏡頭前蓋*1\n\n鏡頭後蓋*1"
     },
     {
@@ -6328,8 +6314,8 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-19T09:18:56.572Z",
+    "previousGeneratedAt": "2026-12-20T09:28:33.437Z",
     "previousProductCount": 418,
-    "productCountChange": 0
+    "productCountChange": -1
   }
 }

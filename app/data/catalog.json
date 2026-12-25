@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-24T10:28:59.494Z",
+  "generatedAt": "2026-12-25T10:40:51.111Z",
   "categoryCount": 66,
   "productCount": 417,
   "categories": [
@@ -4130,7 +4130,7 @@
       "imageUrl": "https://www.ogphoto.com.tw/files/zimg%E5%8F%8D%E5%85%89%E6%9D%BF-1587203185.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=252",
       "description": "官方詳情頁未提供可讀文字內容，請開啟官方頁面確認。",
-      "accessories": "",
+      "accessories": "收納袋 * 1",
       "detailUnavailable": true
     },
     {
@@ -4145,7 +4145,7 @@
       "imageUrl": "https://ogphoto.gglisten.com/files/zimg%E5%8F%8D%E5%85%89-1691739027.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=335",
       "description": "官方詳情頁未提供可讀文字內容，請開啟官方頁面確認。",
-      "accessories": "",
+      "accessories": "收納袋 * 1",
       "detailUnavailable": true
     },
     {
@@ -6314,7 +6314,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-23T10:08:47.803Z",
+    "previousGeneratedAt": "2026-12-24T10:28:59.494Z",
     "previousProductCount": 417,
     "productCountChange": 0
   }

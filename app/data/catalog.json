@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sourceName": "橙攝攝影器材行公開價目表",
   "sourceUrl": "https://www.ogphoto.com.tw/price.php?act=init",
-  "generatedAt": "2026-12-25T10:40:51.111Z",
+  "generatedAt": "2026-12-27T10:23:01.554Z",
   "categoryCount": 66,
   "productCount": 417,
   "categories": [
@@ -3601,8 +3601,8 @@
       "category": "持 續 燈",
       "group": "燈 光",
       "dailyRate": "650",
-      "deposit": "0",
-      "promissoryNote": "3000",
+      "deposit": "2000",
+      "promissoryNote": "15000",
       "imageUrl": "https://ogphoto.gglisten.com/files/zimg300c-1784743046.jpg",
       "sourceUrl": "https://www.ogphoto.com.tw/rent/11_rent_product.php?mid=714",
       "description": "租期3~5天：租用總金額9折\n\n租期6~9天：租用總金額8.5折\n\n租期10~19天：租用總金額8折\n\n租期20天以上：個案報價。\n\n-------------------------------------\n\n■卓越亮度與色彩： 採用獨家 RGBWW 合光技術\n\n■內建藍牙模組，可搭配 Sidus Link&reg; App 遠程遙控與場景預置。\n\n■內建 9 種內建燈光特效",
@@ -6314,7 +6314,7 @@
     }
   ],
   "changesFromPrevious": {
-    "previousGeneratedAt": "2026-12-24T10:28:59.494Z",
+    "previousGeneratedAt": "2026-12-25T10:40:51.111Z",
     "previousProductCount": 417,
     "productCountChange": 0
   }
